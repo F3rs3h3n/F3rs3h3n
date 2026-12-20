@@ -4,7 +4,7 @@ I work in offensive security. For fun, I make electronic music and generative ar
 
 When something behaves unexpectedly, I either write a report or hit record.
 
-## Side projects
+## Random-ass experiments
 
 - [chromatic-drift](https://github.com/F3rs3h3n/chromatic-drift) — I wanted to see what my music looked like. Somehow I ended up building a rendering engine.
 - [V1z](https://github.com/F3rs3h3n/V1z) — My audiovisual sketchbook. Mostly openFrameworks, SuperCollider, and Max.
